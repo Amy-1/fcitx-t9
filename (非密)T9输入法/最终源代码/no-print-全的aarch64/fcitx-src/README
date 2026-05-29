@@ -1,0 +1,10 @@
+Architecture=aarch64
+
+[IMPORTANT NOTICE]
+  a.请根据编译所在的系统架构在本文第一行的 'Architecture' 属性里指定系统架构名称（如x86_64、aarch64、mips等）后再执行 'src' 下的编译脚本；
+  b.有的软件在编译时不能识别所用的机器平台，导致无法继续编译，这时需要在 'configure' 里添加 '--build' 选项，'--build' 选项的值为交叉编译工具链的名称，命名规则：arch[-vendor][-os][-(gun)eabi]，即架构名-工具链提供商-目标操作系统-嵌入式应用二进制接口，例如：aarch64-unknown-linux-gun,具体知识请上网查阅；
+  c.有的软件在编译或者安装到根目录后需要执行一些命令才能正常工作（例如归档管理器file-roller需要执行glib-compile-schemas等命令），通常这些命令被写在了同目录下的 'install.sh' 脚本文件中，执行该脚本即可。
+
+[BUG FIX]
+20200821 by wlj
+  fcitx重启与关闭功能可能导致openbox崩溃，作修改补丁fcitx-4.2.9.8_fix_1.10.tar.gz，已改入fcitx源码包fcitx-4.2.9.8_dict.tar.xz与fcitx-4.2.9.8.tar.xz中。

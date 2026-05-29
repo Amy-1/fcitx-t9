@@ -1,0 +1,7 @@
+[InputMethod]
+UniqueName=t9
+_Name=t9
+IconName=t9
+Priority=5
+LangCode=zh_CN
+Parent=fcitx-pinyin
